@@ -82,6 +82,57 @@
     A <a href="https://sourcequarter.com">Source Quarter</a> product · <a href="/privacidad.html">Privacidad</a> · © Source Quarter LLC
   </footer>
 
+  <div id="consent" class="consent" hidden>
+    <p>Usamos Google Analytics para medir las visitas a este sitio. / We use Google Analytics to measure visits to this site. <a href="/privacidad.html">Privacidad / Privacy</a></p>
+    <div class="consent-actions">
+      <button type="button" id="consent-no" class="consent-btn">No / Decline</button>
+      <button type="button" id="consent-yes" class="consent-btn consent-btn--yes">Aceptar / Accept</button>
+    </div>
+  </div>
+
+  <script>
+    // Google Analytics loads only after the visitor accepts. The choice is remembered in localStorage.
+    (function () {
+      var ID = "G-NY2DE08PWJ";
+      var box = document.getElementById("consent");
+
+      function loadAnalytics() {
+        window.dataLayer = window.dataLayer || [];
+        window.gtag = function () { window.dataLayer.push(arguments); };
+        window.gtag("js", new Date());
+        window.gtag("config", ID);
+        var s = document.createElement("script");
+        s.async = true;
+        s.src = "https://www.googletagmanager.com/gtag/js?id=" + ID;
+        document.head.appendChild(s);
+      }
+
+      function remember(value) {
+        try { localStorage.setItem("mc-analytics", value); } catch (e) {}
+      }
+
+      var saved = null;
+      try { saved = localStorage.getItem("mc-analytics"); } catch (e) {}
+
+      if (saved === "yes") {
+        loadAnalytics();
+      } else if (saved === null) {
+        box.hidden = false;
+      }
+
+      document.getElementById("consent-yes").addEventListener("click", function () {
+        remember("yes");
+        box.hidden = true;
+        loadAnalytics();
+      });
+
+      document.getElementById("consent-no").addEventListener("click", function () {
+        remember("no");
+        box.hidden = true;
+      });
+    })();
+  </script>
+
   <script src="/assets/home.js"></script>
 </body>
 </html>
