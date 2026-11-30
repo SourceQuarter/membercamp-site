@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://membercamp.com/sitemap.xml
