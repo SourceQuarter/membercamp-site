@@ -25,3 +25,24 @@ a.industry-card:focus-visible {
 }
 
 .page-points li { margin: 10px 0; }
+
+/* Gyms pages: list beside the gym picture. */
+.page-points--split { max-width: 960px; }
+.points-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  align-items: center;
+}
+.points-art { order: -1; }
+.points-art img {
+  width: 100%;
+  height: auto;
+  border-radius: 22px;
+  border: 2px solid var(--line);
+  box-shadow: 0 6px 0 var(--line);
+  background: #fff;
+}
+@media (max-width: 760px) {
+  .points-grid { grid-template-columns: 1fr; }
+}
