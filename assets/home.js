@@ -8,7 +8,7 @@
       navF: "Features", navP: "Plans", navIn: "Sign in",
       pill: "Now open",
       titleHl: "Memberships", titleRest: "for your gym, studio or club.",
-      tag1: "Members", tag2: "Plans", tag3: "SINPE", tag4: "Cash and card", tag5: "Overdue list",
+      tag1: "Members", tag2: "Payments", tag3: "Classes", tag4: "Calendar", tag5: "Reports", tag6: "Custom", tag7: "Customer portal",
       lead: "Track your members, their plans and their payments in one place: who's paid, who's due, who's late. For gyms, yoga and dance studios, martial arts, clubs and coworkings. Record payments by SINPE, cash, card or transfer.",
       cta: "Start free",
       note: "Free plan up to 10 active members. No card needed. Set up in under 30 minutes.",
@@ -69,11 +69,11 @@
     es: {
       navF: "Funciones", navP: "Planes", navIn: "Entrar",
       pill: "Ya disponible",
-      titleHl: "Membresías", titleRest: "para tu gimnasio, estudio o club.",
-      tag1: "Miembros", tag2: "Planes", tag3: "SINPE", tag4: "Efectivo y tarjeta", tag5: "Lista de atrasados",
-      lead: "Llevá tus miembros, sus planes y sus pagos en un solo lugar: quién está al día, quién debe y quién se atrasa. Para gimnasios, yoga, danza, artes marciales, clubes y coworkings. Registrá los pagos por SINPE, efectivo, tarjeta o transferencia.",
+      titleHl: "Gestión de membresías para clubs", titleRest: "",
+      tag1: "Miembros", tag2: "Pagos", tag3: "Clases", tag4: "Calendario", tag5: "Informes", tag6: "Personalizado", tag7: "Portal de clientes",
+      lead: "Gestiona las membresías, pagos, reservas y programación de tu studio, club, gimnasio o negocio de una manera fácil.",
       cta: "Empezar gratis",
-      note: "Plan gratuito hasta 10 miembros activos. Sin tarjeta. Listo en menos de 30 minutos.",
+      note: "Plan gratuito hasta 10 miembros activos. Sin tarjeta. Onboarding y migraciones gratis.",
       indTitle: "Hecho para la forma en que manejás tu negocio",
       ind1t: "Entrenadores personales", ind1d: "Paquetes de sesiones y planes mensuales para cada cliente.",
       ind2t: "Yoga y pilates", ind2d: "Planes mensuales ilimitados, paquetes de clases e inscripción simple para nuevos alumnos.",
@@ -140,7 +140,7 @@
       if (t[el.dataset.i18n] !== undefined) el.textContent = t[el.dataset.i18n];
     });
     document.documentElement.lang = lang;
-    btn.textContent = lang === "es" ? "English" : "Español";
+    btn.textContent = lang === "es" ? "Switch to English" : "Cambiar a español";
     try { localStorage.setItem("lang", lang); } catch (e) {}
   }
 
