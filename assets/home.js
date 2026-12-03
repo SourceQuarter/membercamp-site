@@ -13,11 +13,16 @@
       cta: "Start free",
       note: "Free plan up to 10 active members. No card needed. Set up in under 30 minutes.",
       indTitle: "Made for how you run your business",
-      ind1t: "Gyms", ind1d: "Memberships, paid-through dates and overdue lists for every member.",
+      ind1t: "Personal trainers", ind1d: "Session packs and monthly plans for every client.",
       ind2t: "Yoga and pilates", ind2d: "Monthly unlimited plans, class packs and simple sign-up for new students.",
-      ind3t: "Dance studios", ind3d: "Plans per style, term fees and a clear list of who has paid this month.",
+      ind3t: "Pole dance", ind3d: "Plans per style, term fees and a clear list of who has paid this month.",
       ind4t: "Clubs", ind4d: "Annual dues and monthly fees for members, with one list to follow up.",
       ind5t: "Martial arts", ind5d: "Monthly plans by age group, belt exam fees and family memberships.",
+      ind6t: "Fitness studios", ind6d: "Class passes, monthly memberships and drop-in visits for group workouts.",
+      ind7t: "Yoga classes", ind7d: "Unlimited monthly plans and class packs for yoga students.",
+      ind8t: "Dance studios", ind8d: "Term fees, drop-in passes and one list of who has paid.",
+      ind9t: "Group classes", ind9d: "Class passes and monthly memberships for group workouts.",
+      ind10t: "Gyms", ind10d: "Memberships, paid-through dates and overdue lists for every member.",
       catsLead: "Built for",
       cat1: "Gyms", cat2: "Yoga and pilates", cat3: "Dance studios", cat4: "Martial arts", cat5: "Clubs", cat6: "Coworkings",
       fAt: "Every member, one list",
@@ -70,11 +75,16 @@
       cta: "Empezar gratis",
       note: "Plan gratuito hasta 10 miembros activos. Sin tarjeta. Listo en menos de 30 minutos.",
       indTitle: "Hecho para la forma en que manejás tu negocio",
-      ind1t: "Gimnasios", ind1d: "Membresías, fechas de pago y listas de atrasados para cada miembro.",
+      ind1t: "Entrenadores personales", ind1d: "Paquetes de sesiones y planes mensuales para cada cliente.",
       ind2t: "Yoga y pilates", ind2d: "Planes mensuales ilimitados, paquetes de clases e inscripción simple para nuevos alumnos.",
-      ind3t: "Estudios de danza", ind3d: "Planes por estilo, cuotas de término y una lista clara de quién pagó este mes.",
+      ind3t: "Pole dance", ind3d: "Planes por estilo, cuotas de término y una lista clara de quién pagó este mes.",
       ind4t: "Clubes", ind4d: "Cuotas anuales y mensuales de los miembros, con una sola lista para dar seguimiento.",
       ind5t: "Artes marciales", ind5d: "Planes mensuales por grupo de edad, cuotas de exámenes de cinta y membresías familiares.",
+      ind6t: "Estudios de fitness", ind6d: "Pases de clase, membresías mensuales y visitas sueltas para entrenamientos grupales.",
+      ind7t: "Clases de yoga", ind7d: "Planes mensuales ilimitados y paquetes de clases para alumnos de yoga.",
+      ind8t: "Estudios de danza", ind8d: "Cuotas de término, pases por clase y una sola lista de quién pagó.",
+      ind9t: "Clases grupales", ind9d: "Pases de clase y membresías mensuales para entrenamientos grupales.",
+      ind10t: "Gimnasios", ind10d: "Membresías, fechas de pago y listas de atrasados para cada miembro.",
       catsLead: "Hecho para",
       cat1: "Gimnasios", cat2: "Yoga y pilates", cat3: "Estudios de danza", cat4: "Artes marciales", cat5: "Clubes", cat6: "Coworkings",
       fAt: "Cada miembro, en una sola lista",
@@ -127,7 +137,7 @@
   function setLang(lang) {
     const t = dict[lang];
     document.querySelectorAll("[data-i18n]").forEach((el) => {
-      el.textContent = t[el.dataset.i18n];
+      if (t[el.dataset.i18n] !== undefined) el.textContent = t[el.dataset.i18n];
     });
     document.documentElement.lang = lang;
     btn.textContent = lang === "es" ? "English" : "Español";
