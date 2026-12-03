@@ -1,0 +1,27 @@
+/* Industry cards (links) and industry landing pages. */
+
+a.industry-card {
+  color: inherit;
+  text-decoration: none;
+  display: block;
+}
+
+a.industry-card:hover { transform: translateY(-3px); }
+
+a.industry-card:focus-visible {
+  outline: 3px solid #1CB0F6;
+  outline-offset: 4px;
+}
+
+.page-points {
+  max-width: 640px;
+  margin: 48px auto 64px;
+  font-size: 18px;
+}
+
+.page-points h2 {
+  font-size: 26px;
+  margin: 0 0 12px;
+}
+
+.page-points li { margin: 10px 0; }

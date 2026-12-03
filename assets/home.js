@@ -7,22 +7,22 @@
     en: {
       navF: "Features", navP: "Plans", navIn: "Sign in",
       pill: "Now open",
-      titleHl: "Memberships", titleRest: "for your gym, studio or club.",
+      titleHl: "Membership software", titleRest: "for your gym, studio or club.",
       tag1: "Members", tag2: "Payments", tag3: "Classes", tag4: "Calendar", tag5: "Reports", tag6: "Custom", tag7: "Customer portal",
-      lead: "Track your members, their plans and their payments in one place: who's paid, who's due, who's late. For gyms, yoga and dance studios, martial arts, clubs and coworkings. Record payments by SINPE, cash, card or transfer.",
+      lead: "Software to track your members, their plans and their payments in one place: who's paid, who's due, who's late. For gyms, yoga and dance studios, martial arts, clubs and coworkings. Record payments by SINPE, cash, card or transfer.",
       cta: "Start free",
       note: "Free plan up to 10 active members. No card needed. Set up in under 30 minutes.",
       indTitle: "Made for how you run your business",
       featTitle: "Everything in one place",
       ind1t: "Personal trainers", ind1d: "Session packs and monthly plans for every client.",
-      ind2t: "Yoga and pilates", ind2d: "Monthly unlimited plans, class packs and simple sign-up for new students.",
+      ind2t: "Pilates", ind2d: "Monthly unlimited plans, class packs and simple sign-up for new students.",
       ind3t: "Pole dance", ind3d: "Plans per style, term fees and a clear list of who has paid this month.",
       ind4t: "Clubs", ind4d: "Annual dues and monthly fees for members, with one list to follow up.",
       ind5t: "Martial arts", ind5d: "Monthly plans by age group, belt exam fees and family memberships.",
-      ind6t: "Fitness studios", ind6d: "Class passes, monthly memberships and drop-in visits for group workouts.",
-      ind7t: "Yoga classes", ind7d: "Unlimited monthly plans and class packs for yoga students.",
+      ind6t: "Functional training", ind6d: "Class passes, monthly memberships and drop-in visits for group workouts.",
+      ind7t: "Yoga", ind7d: "Unlimited monthly plans and class packs for yoga students.",
       ind8t: "Dance studios", ind8d: "Term fees, drop-in passes and one list of who has paid.",
-      ind9t: "Group classes", ind9d: "Class passes and monthly memberships for group workouts.",
+      ind9t: "Fitness studios", ind9d: "Class passes and monthly memberships for group workouts.",
       ind10t: "Gyms", ind10d: "Memberships, paid-through dates and overdue lists for every member.",
       catsLead: "Built for",
       cat1: "Gyms", cat2: "Yoga and pilates", cat3: "Dance studios", cat4: "Martial arts", cat5: "Clubs", cat6: "Coworkings",
@@ -68,9 +68,9 @@
       a4: "Yes. You can change your plan at any time."
     },
     es: {
-      navF: "Funciones", navP: "Planes", navIn: "Entrar",
+      navF: "Funciones", navP: "Precios", navIn: "Entrar",
       pill: "Ya disponible",
-      titleHl: "Gestión de membresías para clubs", titleRest: "",
+      titleHl: "Software de gestión de membresías", titleRest: "",
       tag1: "Miembros", tag2: "Pagos", tag3: "Clases", tag4: "Calendario", tag5: "Informes", tag6: "Personalizado", tag7: "Portal de clientes",
       lead: "Gestiona las membresías, pagos, reservas y programación de tu studio, club, gimnasio o negocio de una manera fácil.",
       cta: "Empezar gratis",
@@ -78,14 +78,14 @@
       indTitle: "Hecho para la forma en que manejás tu negocio",
       featTitle: "Todo en un solo lugar",
       ind1t: "Entrenadores personales", ind1d: "Paquetes de sesiones y planes mensuales para cada cliente.",
-      ind2t: "Yoga y pilates", ind2d: "Planes mensuales ilimitados, paquetes de clases e inscripción simple para nuevos alumnos.",
+      ind2t: "Pilates", ind2d: "Planes mensuales ilimitados, paquetes de clases e inscripción simple para nuevos alumnos.",
       ind3t: "Pole dance", ind3d: "Planes por estilo, cuotas de término y una lista clara de quién pagó este mes.",
       ind4t: "Clubes", ind4d: "Cuotas anuales y mensuales de los miembros, con una sola lista para dar seguimiento.",
       ind5t: "Artes marciales", ind5d: "Planes mensuales por grupo de edad, cuotas de exámenes de cinta y membresías familiares.",
-      ind6t: "Estudios de fitness", ind6d: "Pases de clase, membresías mensuales y visitas sueltas para entrenamientos grupales.",
-      ind7t: "Clases de yoga", ind7d: "Planes mensuales ilimitados y paquetes de clases para alumnos de yoga.",
-      ind8t: "Estudios de danza", ind8d: "Cuotas de término, pases por clase y una sola lista de quién pagó.",
-      ind9t: "Clases grupales", ind9d: "Pases de clase y membresías mensuales para entrenamientos grupales.",
+      ind6t: "Entrenamiento funcional", ind6d: "Pases de clase, membresías mensuales y visitas sueltas para entrenamientos grupales.",
+      ind7t: "Yoga", ind7d: "Planes mensuales ilimitados y paquetes de clases para alumnos de yoga.",
+      ind8t: "Estudios de baile", ind8d: "Cuotas de término, pases por clase y una sola lista de quién pagó.",
+      ind9t: "Estudios de fitness", ind9d: "Pases de clase y membresías mensuales para entrenamientos grupales.",
       ind10t: "Gimnasios", ind10d: "Membresías, fechas de pago y listas de atrasados para cada miembro.",
       catsLead: "Hecho para",
       cat1: "Gimnasios", cat2: "Yoga y pilates", cat3: "Estudios de danza", cat4: "Artes marciales", cat5: "Clubes", cat6: "Coworkings",
@@ -114,7 +114,7 @@
       fE1: "Contadores de activos, por vencer y atrasados",
       fE2: "Lo esperado vs lo cobrado este mes",
       fE3: "Miembros nuevos y cancelados este mes",
-      plansTitle: "Planes simples",
+      plansTitle: "Precios",
       plansLead: "Elegí según cuántos miembros activos tenés. Cambiá de plan cuando quieras.",
       perMonth: "/ mes",
       p0n: "Plan Inicial", p0s: "Hasta 10 miembros activos", p0x: "Sin tarjeta",
@@ -143,6 +143,9 @@
     });
     document.documentElement.lang = lang;
     btn.textContent = lang === "es" ? "Switch to English" : "Cambiar a español";
+    document.querySelectorAll(".industry-card").forEach((a) => {
+      a.href = lang === "es" ? a.dataset.es : a.dataset.en;
+    });
     try { localStorage.setItem("lang", lang); } catch (e) {}
   }
 
