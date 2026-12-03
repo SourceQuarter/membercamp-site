@@ -11,37 +11,7 @@
     <priority>0.3</priority>
   </url>
   <url>
-    <loc>https://membercamp.com/personal-trainers</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://membercamp.com/entrenadores-personales</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://membercamp.com/pilates</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://membercamp.com/clases-de-pilates</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://membercamp.com/pole-dance</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://membercamp.com/clases-de-pole-dance</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://membercamp.com/boxing</loc>
+    <loc>https://membercamp.com/artes-marciales</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -51,27 +21,17 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://membercamp.com/functional-training</loc>
+    <loc>https://membercamp.com/boxing</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://membercamp.com/entrenamiento-funcional</loc>
+    <loc>https://membercamp.com/clases-de-pilates</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://membercamp.com/clubs</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://membercamp.com/clubes</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://membercamp.com/yoga</loc>
+    <loc>https://membercamp.com/clases-de-pole-dance</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -81,7 +41,27 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://membercamp.com/clubes</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://membercamp.com/clubs</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://membercamp.com/dance-studios</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://membercamp.com/entrenadores-personales</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://membercamp.com/entrenamiento-funcional</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -91,12 +71,22 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://membercamp.com/estudios-de-fitness</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://membercamp.com/fitness-studios</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://membercamp.com/estudios-de-fitness</loc>
+    <loc>https://membercamp.com/functional-training</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://membercamp.com/gimnasios</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -106,7 +96,27 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://membercamp.com/gimnasios</loc>
+    <loc>https://membercamp.com/martial-arts</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://membercamp.com/personal-trainers</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://membercamp.com/pilates</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://membercamp.com/pole-dance</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://membercamp.com/yoga</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>

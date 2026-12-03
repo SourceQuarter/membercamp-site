@@ -708,7 +708,8 @@ body.home .plans {
   padding: 56px 0 48px;
 }
 
-body.home .plans-lead { color: var(--text); font-weight: 600; }
+body.home .plans-lead { color: var(--text); font-weight: 600; max-width: none; white-space: nowrap; }
+@media (max-width: 560px) { body.home .plans-lead { white-space: normal; } }
 
 body.home .plan {
   background: #fff;
