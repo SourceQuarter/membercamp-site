@@ -3,11 +3,13 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#15803D">
+  <meta name="theme-color" content="#58CC02">
   <title>MemberCamp</title>
   <meta name="description" content="MemberCamp — know who's paid, who's due and who's late. For gyms, studios, clubs and coworkings.">
-  <link rel="canonical" href="https://membercamp.com/">
   <link rel="icon" href="/assets/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800;900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/assets/site.css">
   <link rel="stylesheet" href="/assets/home.css">
 </head>
@@ -25,13 +27,23 @@
 
     <main>
       <section class="hero">
-        <div class="wrap hero-grid">
+        <div class="hero-grid">
           <div class="hero-copy">
             <span class="pill" data-i18n="pill">Now open</span>
-            <h1 data-i18n="title">Memberships for your gym, studio or club.</h1>
+            <h1><span class="hl" data-i18n="titleHl">Memberships</span> <span data-i18n="titleRest">for your gym, studio or club.</span></h1>
             <p class="lead" data-i18n="lead">Track your members, their plans and their payments in one place: who's paid, who's due, who's late. For gyms, yoga and dance studios, martial arts, clubs and coworkings. Record payments by SINPE, cash, card or transfer.</p>
             <a class="cta" id="cta" href="https://app.membercamp.com/sign-up" data-i18n="cta">Start free</a>
             <p class="note" data-i18n="note">Free plan up to 10 active members. No card needed. Set up in under 30 minutes.</p>
+            <ul class="tags" aria-label="Features">
+              <li data-i18n="tag1">Members</li>
+              <li data-i18n="tag2">Plans</li>
+              <li data-i18n="tag3">SINPE</li>
+              <li data-i18n="tag4">Cash and card</li>
+              <li data-i18n="tag5">Overdue list</li>
+            </ul>
+          </div>
+          <div class="hero-art">
+            <img src="/assets/industries/gym.png" alt="" width="900" height="600">
           </div>
         </div>
       </section>
@@ -41,17 +53,125 @@
           <p data-i18n="catsLead">Built for</p>
           <ul>
             <li data-i18n="cat1">Gyms</li>
-            <li data-i18n="cat2">Studios</li>
-            <li data-i18n="cat3">Clubs</li>
-            <li data-i18n="cat4">Coworkings</li>
+            <li data-i18n="cat2">Yoga and pilates</li>
+            <li data-i18n="cat3">Dance studios</li>
+            <li data-i18n="cat4">Martial arts</li>
+            <li data-i18n="cat5">Clubs</li>
+            <li data-i18n="cat6">Coworkings</li>
           </ul>
         </div>
       </section>
 
-      <section class="features" id="features">
-        <div class="card"><h3 data-i18n="f1t">Your plans and one sign-up link</h3><p data-i18n="f1d">Set monthly, yearly or custom plans with your own prices. Share one link and new members request to join.</p></div>
-        <div class="card"><h3 data-i18n="f2t">Record any payment</h3><p data-i18n="f2d">SINPE, cash, card, transfer or other. The member's paid-through date updates right away.</p></div>
-        <div class="card"><h3 data-i18n="f4t">Know who's active</h3><p data-i18n="f4d">Active, due and overdue members, and what you expected vs collected this month.</p></div>
+      <section class="industries" aria-labelledby="industries-title">
+        <div class="wrap">
+          <h2 id="industries-title" data-i18n="indTitle">Made for how you run your business</h2>
+          <div class="industry-grid">
+            <article class="industry-card">
+              <img src="/assets/industries/gym.png" alt="" width="900" height="600" loading="lazy">
+              <h3 data-i18n="ind1t">Gyms</h3>
+              <p data-i18n="ind1d">Memberships, paid-through dates and overdue lists for every member.</p>
+            </article>
+            <article class="industry-card">
+              <img src="/assets/industries/pilates.png" alt="" width="900" height="600" loading="lazy">
+              <h3 data-i18n="ind2t">Yoga and pilates</h3>
+              <p data-i18n="ind2d">Monthly unlimited plans, class packs and simple sign-up for new students.</p>
+            </article>
+            <article class="industry-card">
+              <img src="/assets/industries/dance.png" alt="" width="900" height="600" loading="lazy">
+              <h3 data-i18n="ind3t">Dance studios</h3>
+              <p data-i18n="ind3d">Plans per style, term fees and a clear list of who has paid this month.</p>
+            </article>
+            <article class="industry-card">
+              <img src="/assets/industries/boxing.png" alt="" width="900" height="600" loading="lazy">
+              <h3 data-i18n="ind5t">Martial arts</h3>
+              <p data-i18n="ind5d">Monthly plans by age group, belt exam fees and family memberships.</p>
+            </article>
+            <article class="industry-card">
+              <img src="/assets/industries/running-club.png" alt="" width="900" height="600" loading="lazy">
+              <h3 data-i18n="ind4t">Clubs</h3>
+              <p data-i18n="ind4d">Annual dues and monthly fees for members, with one list to follow up.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="feature-rows" id="features">
+        <div class="wrap">
+          <article class="feature-row">
+            <div class="feature-art">
+              <img src="/assets/industries/group-fitness.png" alt="" width="900" height="600" loading="lazy">
+            </div>
+            <div class="feature-text">
+              <h2 data-i18n="fAt">Every member, one list</h2>
+              <p data-i18n="fAd">See who's active, due or overdue at a glance. Each member's status follows their paid-through date, so the list stays current without manual updates.</p>
+              <ul>
+                <li data-i18n="fA1">Search and filter by status</li>
+                <li data-i18n="fA2">Payment history, plan and notes on each member</li>
+                <li data-i18n="fA3">Import and export members as CSV</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="feature-row">
+            <div class="feature-art">
+              <img src="/assets/industries/hip-hop.png" alt="" width="900" height="600" loading="lazy">
+            </div>
+            <div class="feature-text">
+              <h2 data-i18n="fBt">Plans you define</h2>
+              <p data-i18n="fBd">Create monthly, yearly or every-N-days plans with your own prices, sign-up fees and visibility. Change a member's plan whenever they upgrade or downgrade.</p>
+              <ul>
+                <li data-i18n="fB1">Monthly, yearly or custom interval</li>
+                <li data-i18n="fB2">Optional sign-up fee</li>
+                <li data-i18n="fB3">Plan changes apply to future payments only</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="feature-row">
+            <div class="feature-art">
+              <img src="/assets/industries/running-club.png" alt="" width="900" height="600" loading="lazy">
+            </div>
+            <div class="feature-text">
+              <h2 data-i18n="fCt">Record any payment</h2>
+              <p data-i18n="fCd">Log each payment with its method and date. The member's paid-through date moves forward by the plan's interval, and every change is kept in an audit log.</p>
+              <ul>
+                <li data-i18n="fC1">SINPE, cash, card, transfer or other</li>
+                <li data-i18n="fC2">Void a payment if it was recorded by mistake</li>
+                <li data-i18n="fC3">Expected vs collected for the month</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="feature-row">
+            <div class="feature-art">
+              <img src="/assets/industries/yoga.png" alt="" width="900" height="600" loading="lazy">
+            </div>
+            <div class="feature-text">
+              <h2 data-i18n="fDt">One sign-up link</h2>
+              <p data-i18n="fDd">Share a sign-up page for your gym. New members choose a plan and request to join. You approve them, then record their first payment.</p>
+              <ul>
+                <li data-i18n="fD1">Public page with your gym's name and plans</li>
+                <li data-i18n="fD2">New members start as pending until approved</li>
+                <li data-i18n="fD3">Set your own sign-up URL in settings</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="feature-row">
+            <div class="feature-art">
+              <img src="/assets/industries/dance.png" alt="" width="900" height="600" loading="lazy">
+            </div>
+            <div class="feature-text">
+              <h2 data-i18n="fEt">Know where the money is</h2>
+              <p data-i18n="fEd">The overview shows active members, who is due this week, overdue members with the amount owed, and what you collected compared with what you expected.</p>
+              <ul>
+                <li data-i18n="fE1">Active, due and overdue counts</li>
+                <li data-i18n="fE2">Expected vs collected this month</li>
+                <li data-i18n="fE3">New and canceled members this month</li>
+              </ul>
+            </div>
+          </article>
+        </div>
       </section>
 
       <section class="plans" id="plans">
@@ -59,22 +179,42 @@
         <p class="plans-lead" data-i18n="plansLead">Pick by how many active members you have. Change plans any time.</p>
         <div class="plan-grid">
           <div class="plan">
-            <h3 data-i18n="p0n">Free</h3>
+            <h3 data-i18n="p0n">Starter</h3>
             <p class="price">$0<span data-i18n="perMonth">/ month</span></p>
             <p class="seats" data-i18n="p0s">Up to 10 active members</p>
             <p class="plan-note" data-i18n="p0x">No card needed</p>
           </div>
           <div class="plan">
-            <h3 data-i18n="p1n">Basic</h3>
+            <h3 data-i18n="p1n">Standard</h3>
             <p class="price">$9.99<span data-i18n="perMonth">/ month</span></p>
             <p class="seats" data-i18n="p1s">Up to 25 active members</p>
           </div>
           <div class="plan">
-            <h3 data-i18n="p2n">Standard</h3>
+            <h3 data-i18n="p2n">Complete</h3>
             <p class="price">$39.99<span data-i18n="perMonth">/ month</span></p>
             <p class="seats" data-i18n="p2s">Up to 300 active members</p>
           </div>
         </div>
+      </section>
+
+      <section class="faq">
+        <h2 data-i18n="faqTitle">Questions</h2>
+        <details>
+          <summary data-i18n="q1">Do my members pay through MemberCamp?</summary>
+          <p data-i18n="a1">No. Members pay you directly by SINPE, cash, card or transfer. You record each payment in MemberCamp, and it updates their status.</p>
+        </details>
+        <details>
+          <summary data-i18n="q2">Do I need a card to start?</summary>
+          <p data-i18n="a2">No. The Starter plan is free for up to 10 active members, and you don't enter a card to use it.</p>
+        </details>
+        <details>
+          <summary data-i18n="q3">How long does setup take?</summary>
+          <p data-i18n="a3">We designed setup to take under 30 minutes: name your gym, create your plans, and share your sign-up link.</p>
+        </details>
+        <details>
+          <summary data-i18n="q4">Can I change my MemberCamp plan later?</summary>
+          <p data-i18n="a4">Yes. You can change your plan at any time.</p>
+        </details>
       </section>
     </main>
   </div>
@@ -82,57 +222,6 @@
   <footer class="site-footer">
     A <a href="https://sourcequarter.com">Source Quarter</a> product · <a href="/privacidad.html">Privacidad</a> · © Source Quarter LLC
   </footer>
-
-  <div id="consent" class="consent" hidden>
-    <p>Usamos Google Analytics para medir las visitas a este sitio. / We use Google Analytics to measure visits to this site. <a href="/privacidad.html">Privacidad / Privacy</a></p>
-    <div class="consent-actions">
-      <button type="button" id="consent-no" class="consent-btn">No / Decline</button>
-      <button type="button" id="consent-yes" class="consent-btn consent-btn--yes">Aceptar / Accept</button>
-    </div>
-  </div>
-
-  <script>
-    // Google Analytics loads only after the visitor accepts. The choice is remembered in localStorage.
-    (function () {
-      var ID = "G-NY2DE08PWJ";
-      var box = document.getElementById("consent");
-
-      function loadAnalytics() {
-        window.dataLayer = window.dataLayer || [];
-        window.gtag = function () { window.dataLayer.push(arguments); };
-        window.gtag("js", new Date());
-        window.gtag("config", ID);
-        var s = document.createElement("script");
-        s.async = true;
-        s.src = "https://www.googletagmanager.com/gtag/js?id=" + ID;
-        document.head.appendChild(s);
-      }
-
-      function remember(value) {
-        try { localStorage.setItem("mc-analytics", value); } catch (e) {}
-      }
-
-      var saved = null;
-      try { saved = localStorage.getItem("mc-analytics"); } catch (e) {}
-
-      if (saved === "yes") {
-        loadAnalytics();
-      } else if (saved === null) {
-        box.hidden = false;
-      }
-
-      document.getElementById("consent-yes").addEventListener("click", function () {
-        remember("yes");
-        box.hidden = true;
-        loadAnalytics();
-      });
-
-      document.getElementById("consent-no").addEventListener("click", function () {
-        remember("no");
-        box.hidden = true;
-      });
-    })();
-  </script>
 
   <script src="/assets/home.js"></script>
 </body>
