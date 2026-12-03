@@ -95,7 +95,7 @@
       <section class="industries" aria-labelledby="industries-title">
         <div class="wrap">
           <h2 id="industries-title" data-i18n="indTitle">Hecho para la forma en que manejás tu negocio</h2>
-          <div class="industry-grid">
+          <div class="industry-grid" id="industry-grid">
             <a class="industry-card" href="/es/gimnasios">
               <img src="/assets/industries/gym.png" alt="" width="900" height="600" loading="lazy">
               <h3 data-i18n="ind10t">Gimnasios</h3>
@@ -136,22 +136,23 @@
               <h3 data-i18n="ind3t">Pole dance</h3>
               <p data-i18n="ind3d">Planes por estilo, cuotas de término y una lista clara de quién pagó este mes.</p>
             </a>
-            <a class="industry-card" href="/es/boxeo">
+            <a class="industry-card is-extra" href="/es/boxeo">
               <img src="/assets/industries/boxing.png" alt="" width="900" height="600" loading="lazy">
               <h3 data-i18n="ind5t">Boxeo</h3>
               <p data-i18n="ind5d">Paquetes de clases, planes mensuales y sesiones sueltas para alumnos de boxeo.</p>
             </a>
-            <a class="industry-card" href="/es/entrenamiento-funcional">
+            <a class="industry-card is-extra" href="/es/entrenamiento-funcional">
               <img src="/assets/industries/wall-ball.png" alt="" width="900" height="600" loading="lazy">
               <h3 data-i18n="ind6t">Entrenamiento funcional</h3>
               <p data-i18n="ind6d">Pases de clase, membresías mensuales y visitas sueltas para entrenamientos grupales.</p>
             </a>
-            <a class="industry-card" href="/es/estudios-de-fitness">
+            <a class="industry-card is-extra" href="/es/estudios-de-fitness">
               <img src="/assets/industries/group-fitness.png" alt="" width="900" height="600" loading="lazy">
               <h3 data-i18n="ind9t">Estudios de fitness</h3>
               <p data-i18n="ind9d">Pases de clase y membresías mensuales para entrenamientos grupales.</p>
             </a>
           </div>
+          <p class="industry-more"><button type="button" class="industry-toggle" aria-expanded="false" aria-controls="industry-grid" data-more="Ver más" data-less="Ver menos">Ver más</button></p>
         </div>
       </section>
 
@@ -262,5 +263,15 @@
     Un producto de <a href="https://sourcequarter.com">Source Quarter</a> · <a href="/privacidad.html">Privacidad</a> · © Source Quarter LLC
   </footer>
 
+<script>
+document.querySelectorAll(".industry-toggle").forEach(function (b) {
+  b.addEventListener("click", function () {
+    var grid = document.getElementById("industry-grid");
+    var open = grid.classList.toggle("is-expanded");
+    b.setAttribute("aria-expanded", String(open));
+    b.textContent = open ? b.dataset.less : b.dataset.more;
+  });
+});
+</script>
 </body>
 </html>

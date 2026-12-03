@@ -46,3 +46,20 @@ a.industry-card:focus-visible {
 @media (max-width: 760px) {
   .points-grid { grid-template-columns: 1fr; }
 }
+
+/* Homepage industries: first two rows, then "Ver más". */
+.industry-grid .is-extra { display: none; }
+.industry-grid.is-expanded .is-extra { display: block; }
+.industry-more { text-align: center; margin: 24px 0 0; }
+.industry-toggle {
+  background: none;
+  border: 0;
+  padding: 8px 12px;
+  color: var(--primary);
+  font: inherit;
+  font-weight: 800;
+  cursor: pointer;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.industry-toggle:focus-visible { outline: 3px solid #1CB0F6; outline-offset: 3px; border-radius: 6px; }
