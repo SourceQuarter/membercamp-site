@@ -13,6 +13,7 @@
       cta: "Start free",
       note: "Free plan up to 10 active members. No card needed. Set up in under 30 minutes.",
       indTitle: "Made for how you run your business",
+      featTitle: "Everything in one place",
       ind1t: "Personal trainers", ind1d: "Session packs and monthly plans for every client.",
       ind2t: "Yoga and pilates", ind2d: "Monthly unlimited plans, class packs and simple sign-up for new students.",
       ind3t: "Pole dance", ind3d: "Plans per style, term fees and a clear list of who has paid this month.",
@@ -62,7 +63,7 @@
       q2: "Do I need a card to start?",
       a2: "No. The Starter plan is free for up to 10 active members, and you don't enter a card to use it.",
       q3: "How long does setup take?",
-      a3: "We designed setup to take under 30 minutes: name your gym, create your plans, and share your sign-up link.",
+      a3: "We designed setup to take about 10 minutes: name your gym, create your plans, and share your sign-up link.",
       q4: "Can I change my MemberCamp plan later?",
       a4: "Yes. You can change your plan at any time."
     },
@@ -75,6 +76,7 @@
       cta: "Empezar gratis",
       note: "Plan gratuito hasta 10 miembros activos. Sin tarjeta. Onboarding y migraciones gratis.",
       indTitle: "Hecho para la forma en que manejás tu negocio",
+      featTitle: "Todo en un solo lugar",
       ind1t: "Entrenadores personales", ind1d: "Paquetes de sesiones y planes mensuales para cada cliente.",
       ind2t: "Yoga y pilates", ind2d: "Planes mensuales ilimitados, paquetes de clases e inscripción simple para nuevos alumnos.",
       ind3t: "Pole dance", ind3d: "Planes por estilo, cuotas de término y una lista clara de quién pagó este mes.",
@@ -124,7 +126,7 @@
       q2: "¿Necesito tarjeta para empezar?",
       a2: "No. El Plan Inicial es gratis hasta 10 miembros activos, y no necesitás ingresar una tarjeta para usarlo.",
       q3: "¿Cuánto tarda la configuración?",
-      a3: "Diseñamos la configuración para tardar menos de 30 minutos: poné el nombre de tu gimnasio, creá tus planes y compartí tu enlace de inscripción.",
+      a3: "Diseñamos la configuración para tardar unos 10 minutos: poné el nombre de tu gimnasio, creá tus planes y compartí tu enlace de inscripción.",
       q4: "¿Puedo cambiar de plan más adelante?",
       a4: "Sí. Podés cambiar de plan cuando quieras."
     }
