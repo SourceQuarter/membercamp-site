@@ -757,3 +757,18 @@ body.home .site-footer a { color: #1CB0F6; font-weight: 800; }
   .hero-grid { grid-template-columns: 1fr; gap: 40px; }
   .hero-visual { order: 2; }
 }
+
+/* Landing page logo: the blue block from the Memberships highlight. */
+body.home .logo-block {
+  display: inline-block;
+  background: #1CB0F6;
+  color: #fff;
+  font-family: "Nunito", system-ui, sans-serif;
+  font-weight: 900;
+  font-size: 28px;
+  letter-spacing: 0.01em;
+  line-height: 1.2;
+  padding: 8px 20px;
+  border-radius: 18px;
+  box-shadow: 0 5px 0 #1899D6;
+}
