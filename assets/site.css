@@ -34,6 +34,35 @@ body {
   align-items: center;
   justify-content: space-between;
   padding: 20px 0;
+  position: sticky;
+  top: 0;
+  z-index: 50;
+}
+
+/* Solid band behind the sticky header, full viewport width, so page content doesn't show through. */
+.site-header::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 50%;
+  width: 100vw;
+  transform: translateX(-50%);
+  background: var(--bg);
+  z-index: -1;
+}
+
+/* Thin rule under the sticky header, full width. */
+.site-header::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  width: 100vw;
+  height: 1px;
+  transform: translateX(-50%);
+  background: var(--line);
+  z-index: -1;
 }
 
 .brand {
