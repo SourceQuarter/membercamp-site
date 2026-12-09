@@ -783,3 +783,68 @@ body.home .feature-rows .section-title {
   color: var(--ink);
   margin: 0 0 32px;
 }
+
+/* WhatsApp contact: beside the hero CTA, and a floating button on the home page. */
+body.home .cta-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center;
+}
+
+.cta-wa,
+.wa-fab {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background: #25D366;
+  color: #0F172A;
+  font-weight: 700;
+  text-decoration: none;
+  border-radius: 8px;
+  font-size: 16px;
+  min-height: 44px;
+}
+
+.cta-wa {
+  padding: 12px 22px;
+  background: #fff;
+  border: 2px solid #25D366;
+}
+
+.cta-wa:hover { background: #DCFCE7; }
+
+.cta-wa svg,
+.wa-fab svg {
+  width: 20px;
+  height: 20px;
+  flex: none;
+}
+
+.wa-fab {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  z-index: 50;
+  padding: 12px 18px;
+  box-shadow: 0 8px 20px rgba(15, 23, 42, 0.18);
+}
+
+.wa-fab:hover { background: #1EBE5A; }
+
+.wa-fab:focus-visible,
+.cta-wa:focus-visible {
+  outline: 3px solid var(--green);
+  outline-offset: 3px;
+}
+
+@media (max-width: 560px) {
+  .wa-fab {
+    width: 56px;
+    height: 56px;
+    padding: 0;
+    justify-content: center;
+    border-radius: 50%;
+  }
+  .wa-fab .wa-label { display: none; }
+}
