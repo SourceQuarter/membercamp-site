@@ -787,9 +787,9 @@ body.home .feature-rows .section-title {
 /* WhatsApp contact: beside the hero CTA, and a floating button on the home page. */
 body.home .cta-row {
   display: flex;
-  flex-wrap: wrap;
-  gap: 12px;
-  align-items: center;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 14px;
 }
 
 .cta-wa,
@@ -806,13 +806,26 @@ body.home .cta-row {
   min-height: 44px;
 }
 
-.cta-wa {
-  padding: 12px 22px;
+body.home .cta-wa {
+  padding: 12px 26px;
   background: #fff;
+  color: var(--ink);
   border: 2px solid #25D366;
+  border-radius: 14px;
+  font-size: 15px;
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  box-shadow: 0 6px 0 #25D366;
+  transition: transform 0.05s, box-shadow 0.05s;
 }
 
-.cta-wa:hover { background: #DCFCE7; }
+body.home .cta-wa:hover { background: #DCFCE7; }
+
+body.home .cta-wa:active {
+  transform: translateY(4px);
+  box-shadow: 0 2px 0 #25D366;
+}
 
 .cta-wa svg,
 .wa-fab svg {
