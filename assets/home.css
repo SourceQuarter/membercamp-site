@@ -862,5 +862,10 @@ body.home .cta-wa:active {
   .wa-fab .wa-label { display: none; }
 }
 
-/* The feature screenshot links to its full-size image: make the link a block and show the pointer. */
-body.home .feature-art a { display: block; cursor: zoom-in; }
+/* Feature screenshot: a button that opens the full-size image in a pop-up (native dialog, no library). */
+.shot-zoom { display: block; width: 100%; padding: 0; border: 0; background: none; cursor: zoom-in; }
+.shot-dialog { position: fixed; inset: 0; margin: auto; border: 0; padding: 0; background: transparent; max-width: min(96vw, 1400px); max-height: 94vh; }
+.shot-dialog::backdrop { background: rgba(15, 23, 42, 0.72); }
+.shot-dialog img { display: block; width: 100%; height: auto; border-radius: 12px; background: #fff; }
+.shot-close { position: absolute; top: 8px; right: 8px; width: 40px; height: 40px; border: 0; border-radius: 999px; background: #fff; color: var(--ink); font-size: 26px; line-height: 1; cursor: pointer; }
+.shot-close:focus-visible, .shot-zoom:focus-visible { outline: 3px solid var(--green); outline-offset: 3px; }
