@@ -861,3 +861,6 @@ body.home .cta-wa:active {
   }
   .wa-fab .wa-label { display: none; }
 }
+
+/* The feature screenshot links to its full-size image: make the link a block and show the pointer. */
+body.home .feature-art a { display: block; cursor: zoom-in; }
