@@ -876,4 +876,9 @@ body.home .plan-item { display: flex; gap: 10px; align-items: flex-start; }
 body.home .plan-item .tick { flex: 0 0 22px; width: 22px; height: 22px; border-radius: 50%; background: #E3F6EE; color: #2E9E6A; display: inline-flex; align-items: center; justify-content: center; font-size: 13px; font-weight: 900; margin-top: 1px; }
 body.home .plan-item strong { display: block; font-size: 16px; font-weight: 800; color: var(--ink); }
 body.home .plan-item small { display: block; font-size: 14px; font-weight: 600; color: var(--muted); margin-top: 3px; line-height: 1.4; }
-body.home .info { display: inline-flex; align-items: center; justify-content: center; width: 18px; height: 18px; margin-left: 4px; border-radius: 50%; border: 2px solid #55AEF0; color: #3D92D4; font-size: 12px; font-weight: 900; cursor: help; vertical-align: 2px; }
+body.home .tip { position: relative; display: inline-flex; align-items: center; justify-content: center; margin: 0 0 0 6px; padding: 0; border: 0; background: none; color: #64748B; cursor: help; vertical-align: middle; border-radius: 50%; }
+body.home .tip:focus-visible { outline: 2px solid #55AEF0; outline-offset: 2px; }
+body.home .tip:hover { color: var(--ink); }
+body.home .tip::after { content: attr(data-tip); position: absolute; bottom: calc(100% + 8px); left: 50%; transform: translateX(-50%); width: max-content; max-width: 240px; padding: 6px 10px; background: #fff; color: var(--ink); border: 1px solid var(--line); border-radius: 6px; box-shadow: 0 4px 12px rgba(15, 23, 42, 0.12); font-size: 12px; font-weight: 500; line-height: 1.4; text-align: left; white-space: normal; opacity: 0; pointer-events: none; transition: opacity 0.15s; z-index: 10; }
+body.home .tip:hover::after,
+body.home .tip:focus-visible::after { opacity: 1; }
